@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "B站投屏助手 (DLNA)",
+  "version": "1.0.0",
+  "description": "在 B 站视频页加一个「📺 投屏」悬浮球，把视频直链推送到局域网 DLNA 电视/盒子（小米、索尼、TCL、创维、当贝等）。纯本地通信，无任何服务器。",
+  "permissions": ["storage", "declarativeNetRequest"],
+  "host_permissions": [
+    "*://*.bilibili.com/*",
+    "*://*.bilibili.tv/*",
+    "*://*.qrserver.com/*",
+    "*://*.bilivideo.com/*",
+    "http://*/*",
+    "http://localhost/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "B站投屏助手：授权与诊断",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
